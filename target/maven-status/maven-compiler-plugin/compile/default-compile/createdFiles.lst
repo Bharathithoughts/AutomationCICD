@@ -1,0 +1,8 @@
+seleniumpracver\pageobjects\OrderPage.class
+seleniumpracver\pageobjects\ConfirmationPage.class
+seleniumpracver\pageobjects\ProductCatalogue.class
+seleniumpracver\pageobjects\CartPage.class
+seleniumpracver\pageobjects\CheckoutPage.class
+seleniumpracver\AbstractComponenets\AbstractComponenet.class
+seleniumpracver\pageobjects\LandingPage.class
+seleniumpracver\resources\ExtentReporterNG.class
